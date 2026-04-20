@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-20T12:51:20 IST" name="Surefire suite" finished-at="2026-04-20T12:51:41 IST" duration-ms="20514">
+    <groups>
+    </groups>
+    <test started-at="2026-04-20T12:51:20 IST" name="Surefire test" finished-at="2026-04-20T12:51:41 IST" duration-ms="20514">
+      <class name="testLayer.TestClass">
+        <test-method is-config="true" signature="browserSetup()[pri:0, instance:testLayer.TestClass@78b1cc93]" started-at="2026-04-20T12:51:20 IST" name="browserSetup" finished-at="2026-04-20T12:51:30 IST" duration-ms="10065" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserSetup -->
+        <test-method signature="loginTest()[pri:1, instance:testLayer.TestClass@78b1cc93]" started-at="2026-04-20T12:51:30 IST" name="loginTest" finished-at="2026-04-20T12:51:36 IST" duration-ms="5254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="addItemsToCart()[pri:2, instance:testLayer.TestClass@78b1cc93]" started-at="2026-04-20T12:51:36 IST" name="addItemsToCart" finished-at="2026-04-20T12:51:37 IST" duration-ms="1102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addItemsToCart -->
+        <test-method signature="goToCart()[pri:3, instance:testLayer.TestClass@78b1cc93]" started-at="2026-04-20T12:51:37 IST" name="goToCart" finished-at="2026-04-20T12:51:38 IST" duration-ms="1067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToCart -->
+        <test-method signature="checkout()[pri:4, instance:testLayer.TestClass@78b1cc93]" started-at="2026-04-20T12:51:38 IST" name="checkout" finished-at="2026-04-20T12:51:39 IST" duration-ms="1059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkout -->
+        <test-method signature="oneStepCheckout()[pri:5, instance:testLayer.TestClass@78b1cc93]" started-at="2026-04-20T12:51:39 IST" name="oneStepCheckout" finished-at="2026-04-20T12:51:40 IST" duration-ms="1611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- oneStepCheckout -->
+        <test-method signature="twoStepCheckout()[pri:6, instance:testLayer.TestClass@78b1cc93]" started-at="2026-04-20T12:51:40 IST" name="twoStepCheckout" finished-at="2026-04-20T12:51:40 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- twoStepCheckout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testLayer.TestClass@78b1cc93]" started-at="2026-04-20T12:51:40 IST" name="tearDown" finished-at="2026-04-20T12:51:41 IST" duration-ms="297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testLayer.TestClass -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
